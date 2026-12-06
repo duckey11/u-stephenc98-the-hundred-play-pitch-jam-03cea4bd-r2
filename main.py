@@ -16,7 +16,7 @@ ENTRY = (
     "in thirty seconds you pick one power from the shelf and pitch it as "
     "the fix before they walk out.\n"
     "Why replay: Every run restocks the shelf with 12 different powers "
-    "from a deck of 100 and brings customers with new problems, so the "
+    "from a deck of 100 and brings customers with new predicaments, so the "
     "same power can save the day in one run and backfire in the next: "
     "super-hearing helps a detective eavesdrop on a suspect, but ruins a "
     "librarian who hears every whisper.\n"
